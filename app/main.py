@@ -1,13 +1,13 @@
 import sys
 
-from PySide6.QtWidgets import QApplication, QMainWindow
+from main_window import MainWindow
+
+from PySide6.QtWidgets import QApplication
 
 def main() -> None:
     app = QApplication(sys.argv)
 
-    window = QMainWindow()
-    window.setWindowTitle("Markdown Notes App")
-    window.resize(1000, 700)
+    window = MainWindow()
     window.show()
 
     sys.exit(app.exec())
