@@ -4,8 +4,6 @@ A desktop markdown notes application built with Python and PySide6.
 
 ## Overview
 
-This Markdown Notes App is a small desktop application for creating, editing, previewing, and deleting markdown notes.
-
 The project was built to practice desktop application development, GUI programming with PySide6, local data storage with SQLite, and clean project structure.
 
 ## Features
